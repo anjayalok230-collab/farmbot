@@ -49,7 +49,7 @@ Get-ChildItem -Path ClaoClan.exe_extracted -Recurse -Filter "*.pyc" | Select-Obj
 Catat path lengkap ke `clashbot.pyc` — biasanya di `ClaoClan.exe_extracted\PYZ.pyz_XXXXXXXX_extracted\clashbot.pyc`.
 
 ---
-
+*SKIP AJA INI BRAI*
 ## Step 2 — Generate Ed25519 Keypair
 
 Buat file `gen_keypair.py`:
@@ -72,6 +72,8 @@ with open('keypair.json', 'w') as f:
 
 print("[+] Saved: keypair.json")
 ```
+--------------------
+
 
 Jalankan:
 ```bash
@@ -81,7 +83,7 @@ py -3.11 gen_keypair.py
 Output: file `keypair.json` berisi public dan private key milik kita sendiri.
 
 ---
-
+*SKIP AJA INI BRAI*
 ## Step 3 — Patch Public Key di Bytecode
 
 Buat file `patch_pubkey.py`:
@@ -147,6 +149,8 @@ print("[+] Saved: clashbot_patched.pyc")
 ```
 
 > **Penting:** Ganti `PYZ.pyz_XXXXXXXX_extracted` dengan nama folder UUID yang muncul di Step 1.
+---------------------------
+
 
 Jalankan:
 ```bash
@@ -314,8 +318,7 @@ Dari dalam folder `ClaoClan.exe_extracted\`:
 ```bash
 cd ClaoClan.exe_extracted
 
-py -3.11 -m PyInstaller --onefile --noconsole lanzador.py --distpath D:\DATA\Lacta\BOT --add-data "plantillas;plantillas" --add-data "config.json;." --add-data "menu;menu" --hidden-import clashbot --collect-data rapidocr_onnxruntime --paths "D:\DATA\Lacta\ClaoClan_1.2\ClaoClan.exe_extracted"
---
+notes : ojok lali dispath e diganti pake folder baru, terus paths e diarahkan sesuai folder 
 
 py -3.11 -m PyInstaller --onefile --noconsole lanzador.py --distpath D:\Fun\ClaoClan_1.2\Bot --add-data "plantillas;plantillas" --add-data "config.json;." --add-data "menu;menu" --hidden-import clashbot --collect-data rapidocr_onnxruntime --paths "D:\Fun\ClaoClan_1.2\ClaoClan.exe_extracted"
 
